@@ -1,5 +1,6 @@
 /* Prints a table of squares using a while statement */
 #include <stdio.h>
+
 int main(void)
 {
   int i, n;

@@ -4,7 +4,7 @@
 #define MIN_LIMIT 1
 #define DIVISOR 2
 
-int main()
+int main(void)
 {
     int i;
 

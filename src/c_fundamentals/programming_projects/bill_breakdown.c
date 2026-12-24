@@ -25,4 +25,6 @@ int main(void)
 
     printf("The breakdown is: %d twenties, %d tens, %d fives, and %d ones.\n", 
         twenty_amout, ten_amount, five_amount, one_amount);
+
+    return 0;
 }

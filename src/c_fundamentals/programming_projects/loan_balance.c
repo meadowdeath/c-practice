@@ -25,4 +25,6 @@ int main(void)
 
     balance = balance * (LOAN_BASE + (interest_rate / PERCENTAGE_CONVERSION) / MONTHS_IN_YEAR) - monthly_payment;
     printf("Balance remaining after third payment: %.2f\n", balance);
+
+    return 0;
 }
